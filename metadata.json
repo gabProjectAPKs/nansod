@@ -1,0 +1,6 @@
+{
+  "name": "NanSod",
+  "description": "Native Android Sudoku Solver Overlay that captures standard-grid puzzles and floats live overlays of solved digits on top using DokuSolver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

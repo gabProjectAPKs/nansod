@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Retro Pixelized Camera Focus Brackets (Stark White) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,26h16v6h-10v10h-6V26z M82,26h-16v6h10v10h6V26z M26,82h16v-6h-10v-10h-6V82z M82,82h-16v-6h10v-10h6V82z" />
+
+    <!-- Sleek 3x3 Pixel Sudoku Matrix (Light Grey #DCDCE0) -->
+    <path
+        android:fillColor="#DCDCE0"
+        android:pathData="M38,38h32v3h-32V38z M38,47h32v2h-32V47z M38,57h32v2h-32V57z M38,67h32v3h-32V67z" />
+    <path
+        android:fillColor="#DCDCE0"
+        android:pathData="M38,38v32h3v-32H38z M47,38v32h2v-32H47z M57,38v32h2v-32H57z M67,38v32h3v-32H67z" />
+
+    <!-- Pixel Digit "5" inside top-left cell -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,41h5v1h-4v1h4v3h-5v-1h4v-1h-4V41z" />
+
+    <!-- Pixel Digit "9" inside center cell -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,51h5v3h-4v2h4v-5zm4,1v1h-3v-1h3z" />
+
+    <!-- Pixel Digit "3" inside bottom-right cell -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M61,61h5v1h-4v1h4v1h-4v1h4v1h-5v-1h4v-1h-4v-1h4v-1h-4V61z" />
+</vector>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#0C0C0E"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Retro elegant pixel grid dots/lines -->
+    <path
+        android:fillColor="#1F1F24"
+        android:pathData="M18,0 H20 V108 H18 Z M36,0 H38 V108 H36 Z M54,0 H56 V108 H54 Z M72,0 H74 V108 H72 Z M90,0 H92 V108 H90 Z" />
+    <path
+        android:fillColor="#1F1F24"
+        android:pathData="M0,18 V20 H108 V18 Z M0,36 V38 H108 V36 Z M0,54 V56 H108 V54 Z M0,72 V74 H108 V72 Z M0,90 V92 H108 V90 Z" />
+</vector>
